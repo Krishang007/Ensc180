@@ -1,0 +1,7 @@
+# Guard against accidental staging of course documents and local exports.
+*.[pP][dD][fF]
+*.[dD][oO][cC]*
+*.[pP][pP][tT]*
+*.[zZ][iI][pP]
+*.asv
+.DS_Store
