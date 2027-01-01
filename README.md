@@ -19,6 +19,4 @@ The course references use the ENSC 180 lecture and question numbers. The reposit
 
 ## Personal study
 
-[Formula guide](formulas) · [Academic integrity and sharing checklist](STUDY.md)
-
-This private archive includes completed solutions. The study guides are AI-assisted. Check the course rules before using any material for assessment or sharing it with others.
+[Formula guide](formulas) 
