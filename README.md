@@ -11,12 +11,10 @@ How can we tell whether a mathematical model captures what matters? These MATLAB
 | [3 · Compression and linear systems](Assignment/a3) | How do we measure information loss and check a numerical solution? |
 | [4 · Fitting and nonlinear equations](Assignment/a4) | How does fitting observations differ from satisfying equations? |
 
-## Labs and practice
+## Labs, practice and formulas
 
 [Lab guide](Labs) pairs MATLAB examples with the course questions and MathWorks references. [Midterm practice](MidtermPrep) connects the practice sets to the underlying formulas.
 
 The course references use the ENSC 180 lecture and question numbers. The repository contains MATLAB source and Live Scripts. Image files are external inputs, listed beside the exercises that use them.
 
-## Personal study
-
-[Formula guide](formulas) 
+[Formula sheet](formulas) covers statistics, probability, linear systems, transforms, fitting and numerical calculus.
